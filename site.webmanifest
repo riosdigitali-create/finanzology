@@ -1,0 +1,14 @@
+{
+  "name": "Finanzology",
+  "short_name": "Finanzology",
+  "description": "Estrategias financieras diseñadas alrededor de tu vida.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#10182E",
+  "lang": "es-MX",
+  "icons": [
+    { "src": "assets/img/logo-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/img/logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
